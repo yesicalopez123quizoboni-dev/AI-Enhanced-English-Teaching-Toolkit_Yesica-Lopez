@@ -1,0 +1,6 @@
+{
+  "name": "AI-Enhanced English Teaching Toolkit",
+  "description": "Professional teaching portfolio by Yessica Carolina López Quisovoni for Didactics of English (503438690) at UNAD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
