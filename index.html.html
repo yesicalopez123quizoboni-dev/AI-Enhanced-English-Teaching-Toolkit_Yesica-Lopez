@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Enhanced English Teaching Toolkit – Yessica López</title>
+<meta name="description" content="Professional teaching portfolio for the course Didactics of English (UNAD): skill expert, didactic unit, teaching demonstration, AI-enhanced activity and critical reflection.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #12233b;
+    --muted: #4a5b70;
+    --teal: #0f766e;
+    --teal-dark: #0a5a54;
+    --tint: #e8f3f4;
+    --line: #cddbe0;
+    --paper: #ffffff;
+    --amber: #f2b544;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.65; }
+  a { color: var(--teal-dark); }
+  :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 2px; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 10; }
+  .skip:focus { left: 0; }
+
+  .layout { display: block; }
+  .rail { background: var(--ink); color: #fff; padding: 1rem 1.25rem; position: sticky; top: 0; z-index: 5; }
+  .rail .who { margin: 0 0 .5rem; font-family: var(--serif); font-weight: 700; font-size: 1.05rem; }
+  .rail .course { margin: 0 0 .75rem; font-size: .875rem; color: #c3d2e3; display: none; }
+  .rail ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .25rem; overflow-x: auto; }
+  .rail a { display: block; white-space: nowrap; padding: .4rem .7rem; color: #fff; text-decoration: none; border-bottom: 3px solid transparent; font-size: .95rem; }
+  .rail a:hover { border-bottom-color: var(--amber); }
+
+  main { padding: 2rem 1.25rem 4rem; max-width: 46rem; margin: 0 auto; }
+  .hero { padding-bottom: 2.5rem; border-bottom: 1px solid var(--line); }
+  h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.08; margin: 0 0 1.25rem; letter-spacing: -0.01em; }
+  h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(1.5rem, 3.5vw, 2rem); line-height: 1.2; margin: 0 0 1rem; }
+  .lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 1rem; }
+  section { padding: 2.5rem 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  .purpose { background: var(--tint); border-left: 4px solid var(--teal); padding: 1rem 1.25rem; margin: 0 0 1.5rem; }
+  .purpose strong { display: block; margin-bottom: .25rem; }
+  .purpose p { margin: 0; }
+  h3 { font-family: var(--sans); font-size: 1rem; font-weight: 600; margin: 0 0 .6rem; }
+  .resources { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+  .resources a { display: inline-block; padding: .55rem 1rem; border: 2px solid var(--teal); border-radius: 6px; color: var(--teal-dark); font-weight: 600; text-decoration: none; background: #fff; }
+  .resources a:hover { background: var(--teal); color: #fff; }
+  .resources a.off { border-color: var(--line); color: var(--muted); background: #f4f7f8; cursor: not-allowed; font-weight: 500; }
+  .video { position: relative; aspect-ratio: 16 / 9; margin: 0 0 1.25rem; background: var(--ink); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .refs { padding-left: 1.5rem; text-indent: -1.5rem; margin: 0; }
+  footer { background: var(--ink); color: #c3d2e3; padding: 1.5rem 1.25rem; font-size: .9rem; }
+  footer p { max-width: 46rem; margin: 0 auto; }
+
+  @media (min-width: 920px) {
+    .layout { display: grid; grid-template-columns: 17rem 1fr; }
+    .rail { position: sticky; top: 0; height: 100vh; padding: 2rem 1.25rem; overflow-y: auto; }
+    .rail .who { font-size: 1.25rem; }
+    .rail .course { display: block; }
+    .rail ul { flex-direction: column; gap: 0; overflow: visible; }
+    .rail a { white-space: normal; padding: .55rem .25rem; border-bottom: 1px solid #2a3f5c; }
+    main { padding: 3rem 3rem 5rem; margin: 0; }
+    footer { padding-left: calc(17rem + 3rem); }
+    footer p { margin: 0; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="layout">
+  <header class="rail">
+    <p class="who">Yessica Carolina López Quisovoni</p>
+    <p class="course">Didactics of English, UNAD</p>
+    <nav aria-label="Toolkit sections">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#phase2">Phase 2: Writing expert</a></li>
+        <li><a href="#phase3">Phase 3: Didactic unit</a></li>
+        <li><a href="#phase4">Phase 4: Teaching in action</a></li>
+        <li><a href="#phase5">Phase 5: AI-enhanced activity</a></li>
+        <li><a href="#reflection">Critical reflection on AI</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <h1>AI-Enhanced English Teaching Toolkit</h1>
+      <p class="lead">A professional portfolio that follows my growth as a future English teacher through the course Didactics of English (503438690).</p>
+      <p>Welcome. My name is Yessica Carolina López Quisovoni and I am studying at Universidad Nacional Abierta y a Distancia (UNAD). This site gathers the main products I developed in the course: a skill-expert presentation and lesson design, a collaborative didactic unit, a simulated teaching demonstration, an AI-enhanced activity and a critical reflection on artificial intelligence and the role of English teachers.</p>
+      <div class="purpose">
+        <strong>Pedagogical purpose and value</strong>
+        <p>The toolkit shows how my practice grew across the course: from understanding how a skill is taught, to designing a coherent unit with colleagues, to implementing a lesson with intentional strategies, and finally to integrating technology responsibly. Each section explains why the resource matters for English language teaching.</p>
+      </div>
+    </section>
+
+    <section id="phase2" aria-labelledby="h-phase2">
+      <h2 id="h-phase2">Phase 2: Skill expert in writing</h2>
+      <div class="purpose">
+        <strong>Pedagogical purpose and value</strong>
+        <p>I took the role of Skill Expert in writing. I analyzed how writing is taught as a process, with model text analysis, guided writing, free writing and feedback, supported by strategies such as process writing, model texts and peer feedback. The one-hour lesson for a B1 university group shows how this theory becomes a concrete lesson with materials. It connects the Communicative Approach and the CEFR descriptors with classroom decisions.</p>
+      </div>
+      <h3>Resources</h3>
+      <ul class="resources">
+        <li><a data-link="phase2Presentation">Expert presentation</a></li>
+        <li><a data-link="phase2Video">Expert video</a></li>
+        <li><a data-link="phase2Kit">Instructional design kit</a></li>
+      </ul>
+    </section>
+
+    <section id="phase3" aria-labelledby="h-phase3">
+      <h2 id="h-phase3">Phase 3: Didactic unit for A2 learners</h2>
+      <div class="purpose">
+        <strong>Pedagogical purpose and value</strong>
+        <p>This collaborative unit for A2 secondary school students has four connected lessons: introducing myself, family and routines, hobbies, and the final challenge “Meet My Friend”. It shows coherence between objectives, activities, materials and assessment, and the integration of speaking, reading, listening and writing. My contribution was Lesson 4 and the assessment design, which use interaction tasks, a rubric, a quiz and self-assessment. My Gamification synthesis shows how points, badges and challenges can motivate shy learners.</p>
+      </div>
+      <h3>Resources</h3>
+      <ul class="resources">
+        <li><a data-link="phase3Unit">Didactic unit</a></li>
+        <li><a data-link="phase3Lesson4">Lesson 4 plan and materials</a></li>
+        <li><a data-link="phase3Infographic">Gamification infographic</a></li>
+      </ul>
+    </section>
+
+    <section id="phase4" aria-labelledby="h-phase4">
+      <h2 id="h-phase4">Phase 4: Teaching in action</h2>
+      <div class="purpose">
+        <strong>Pedagogical purpose and value</strong>
+        <p>I revised Lesson 4 with High Impact Teaching Strategies and Rosenshine’s Principles and recorded a simulated teaching demonstration in English. The revised plan marks each strategy and writes the real questions, instructions, models and feedback of the teacher. It turns planning into visible practice: explaining clearly, modeling, scaffolding, checking understanding and giving feedback.</p>
+      </div>
+      <div class="video">
+        <iframe src="https://www.youtube.com/embed/vJn2IIwf6DU" title="Simulated teaching demonstration of Lesson 4: Meet My Friend" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <h3>Resources</h3>
+      <ul class="resources">
+        <li><a href="https://youtu.be/vJn2IIwf6DU" target="_blank" rel="noopener">Open the video on YouTube</a></li>
+        <li><a data-link="phase4LessonPlan">Revised lesson plan</a></li>
+      </ul>
+    </section>
+
+    <section id="phase5" aria-labelledby="h-phase5">
+      <h2 id="h-phase5">Phase 5: AI-enhanced activity</h2>
+      <div class="purpose">
+        <strong>Pedagogical purpose and value</strong>
+        <p>The activity “Meet My Friend with an AI Partner” uses AI to prepare input and practice for A2 speaking: a model dialogue, a vocabulary task, role-play cards, comprehension questions, an AI role-play partner and differentiated versions. The teacher reviews every output and the main communication stays between students. It shows a responsible way to integrate AI that supports interaction, confidence and learner autonomy.</p>
+      </div>
+      <h3>Resources</h3>
+      <ul class="resources">
+        <li><a data-link="phase5Activity">AI-enhanced activity</a></li>
+        <li><a data-link="phase5ToolAnalysis">Analysis of the AI tool</a></li>
+      </ul>
+    </section>
+
+    <section id="reflection" aria-labelledby="h-reflection">
+      <h2 id="h-reflection">Critical reflection on AI</h2>
+      <div class="purpose">
+        <strong>Pedagogical purpose and value</strong>
+        <p>This reflection discusses how AI is transforming English language teaching and how the role of the teacher is changing. It covers opportunities, challenges, ethics, learner autonomy, critical thinking and the importance of human interaction. It matters because integrating technology needs critical judgment and not only enthusiasm.</p>
+      </div>
+      <h3>Resources</h3>
+      <ul class="resources">
+        <li><a data-link="reflection">Read the reflection</a></li>
+      </ul>
+    </section>
+
+    <section id="references" aria-labelledby="h-references">
+      <h2 id="h-references">References</h2>
+      <p class="refs">Peachey, N. (2024). <em>AI activities and resources for English language teachers</em>. British Council. <a href="https://doi.org/10.57884/DKKR-QF54" target="_blank" rel="noopener">https://doi.org/10.57884/DKKR-QF54</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <p>Yessica Carolina López Quisovoni. Didactics of English (503438690), Universidad Nacional Abierta y a Distancia. December 2026.</p>
+</footer>
+
+<script>
+  /* EDIT HERE: paste each link between the quotes. Leave "" for links you do not have yet. */
+  const LINKS = {
+    phase2Presentation: "",
+    phase2Video: "",
+    phase2Kit: "",
+    phase3Unit: "",
+    phase3Lesson4: "",
+    phase3Infographic: "",
+    phase4LessonPlan: "",
+    phase5Activity: "",
+    phase5ToolAnalysis: "",
+    reflection: ""
+  };
+
+  document.querySelectorAll("[data-link]").forEach(function (a) {
+    var url = LINKS[a.dataset.link];
+    if (url && url !== "ADD LINK") {
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+    } else {
+      a.removeAttribute("href");
+      a.setAttribute("aria-disabled", "true");
+      a.classList.add("off");
+      a.textContent = a.textContent + " (link coming soon)";
+    }
+  });
+</script>
+</body>
+</html>
